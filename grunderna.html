@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Grunderna | HTML Guiden</title>
+    <meta name="description" content="Lär dig grunderna i HTML. En enkel guide om HTML:s historia, struktur, tillgänglighet och hur webbsidor byggs.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
+    <header>
+        <nav aria-label="Huvudmeny">
+            <a href="index.html">Hem</a>
+            <a href="historia.html">Historia</a>
+            <a href="grunderna.html">Grunderna</a>
+            <a href="tillganglighet.html">Tillgänglighet</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container-med-meny">
+        
+        <aside>
+            <nav aria-label="Sidmeny">
+                <h3>Navigera</h3>
+                <ul>
+                    <li><a href="#struktur">HTML Struktur</a></li>
+                    <li><a href="#semantik">Semantik</a></li>
+                    <li><a href="#text">Text & Rubriker</a></li>
+                    <li><a href="#css-text">CSS Typsnitt</a></li>
+                    <li><a href="#css-farg">CSS Färg</a></li>
+                    <li><a href="#css-layout">CSS Layout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="content">
+            <h1>Element & Egenskaper</h1>
+            <p>Här är en sammanfattning av de viktigaste taggarna och egenskaperna.</p>
+
+            <h2 id="struktur">HTML Struktur</h2>
+            <ul>
+                <li><strong>&lt;!DOCTYPE&gt;</strong> – Specificerar vilken version av HTML som används.</li>
+                <li><strong>&lt;html&gt;</strong> – Rotelementet som innehåller alla andra element.</li>
+                <li><strong>&lt;head&gt;</strong> – Behållare för metadata, titel och länkar till CSS.</li>
+                <li><strong>&lt;title&gt;</strong> – Titeln på dokumentet (visas i fliken).</li>
+                <li><strong>&lt;style&gt;</strong> – Skriv CSS direkt i HTML-filen.</li>
+                <li><strong>&lt;link&gt;</strong> – Kopplar ihop HTML med externa filer (style.css).</li>
+                <li><strong>&lt;body&gt;</strong> – Huvudinnehållet där all text och bilder visas.</li>
+            </ul>
+
+            <h2 id="semantik">Semantiska element</h2>
+            <ul>
+                <li><strong>&lt;main&gt;</strong> – Huvudinnehållet på sidan.</li>
+                <li><strong>&lt;header&gt;</strong> – Sidhuvud med logotyp och navigation.</li>
+                <li><strong>&lt;section&gt;</strong> – Delar upp innehållet i tydliga avsnitt.</li>
+                <li><strong>&lt;footer&gt;</strong> – Sidfot med kontaktinfo.</li>
+                <li><strong>&lt;article&gt;</strong> – En fristående del av innehåll.</li>
+                <li><strong>&lt;aside&gt;</strong> – Innehåll vid sidan av (som den här menyn).</li>
+            </ul>
+
+            <h2 id="text">Text & Rubriker</h2>
+            <ul>
+                <li><strong>&lt;a&gt;</strong> – Länkar till andra sidor.</li>
+                <li><strong>&lt;span&gt;</strong> – Styla en specifik del av texten.</li>
+                <li><strong>&lt;p&gt;</strong> – Ett vanligt textstycke.</li>
+                <li><strong>&lt;h1&gt; … &lt;h6&gt;</strong> – Rubriker (h1 är störst).</li>
+                <li><strong>&lt;ol&gt;</strong> – Numrerad lista.</li>
+                <li><strong>&lt;ul&gt;</strong> – Punktlista.</li>
+                <li><strong>&lt;li&gt;</strong> – Ett objekt i en lista.</li>
+                <li><strong>&lt;strong&gt;</strong> – Fet text.</li>
+                <li><strong>&lt;em&gt;</strong> – Kursiv text.</li>
+            </ul>
+
+            <h2 id="css-text">CSS: Typsnitt & Stilar</h2>
+            <ul>
+                <li><strong>font-family</strong> – Vilket typsnitt som ska användas.</li>
+                <li><strong>font-weight</strong> – Tjocklek på texten (fetstil).</li>
+                <li><strong>font-style</strong> – Stil (t.ex. kursiv).</li>
+                <li><strong>font-size</strong> – Textstorlek.</li>
+                <li><strong>text-decoration</strong> – T.ex. understruken text.</li>
+                <li><strong>text-transform</strong> – Ändra till STORA eller små bokstäver.</li>
+                <li><strong>text-align</strong> – Justera texten (vänster/höger/mitten).</li>
+            </ul>
+
+            <h2 id="css-farg">CSS: Färger</h2>
+            <ul>
+                <li><strong>color</strong> – Textfärg.</li>
+                <li><strong>background-color</strong> – Bakgrundsfärg.</li>
+                <li><strong>background-image</strong> – Bakgrundsbild.</li>
+                <li><strong>linear-gradient(...)</strong> – Färgövergång.</li>
+            </ul>
+
+            <h2 id="css-layout">CSS: Layout</h2>
+            <ul>
+                <li><strong>div</strong> – En behållare för layout.</li>
+                <li><strong>width / height</strong> – Bredd och höjd.</li>
+                <li><strong>max-width</strong> – Max bredd ett element får ha.</li>
+                <li><strong>margin</strong> – Avstånd utanför kanten.</li>
+                <li><strong>padding</strong> – Avstånd inuti kanten.</li>
+                <li><strong>display</strong> – Hur elementet visas (block/flex).</li>
+                <li><strong>gap</strong> – Avstånd mellan rutor.</li>
+            </ul>
+        </div>
+    </main>
+</body>
+</html>

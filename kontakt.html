@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt | HTML Guiden</title>
+    <meta name="description" content="Lär dig grunderna i HTML. En enkel guide om HTML:s historia, struktur, tillgänglighet och hur webbsidor byggs.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
+    <header>
+        <nav aria-label="Huvudmeny">
+            <a href="index.html">Hem</a>
+            <a href="historia.html">Historia</a>
+            <a href="grunderna.html">Grunderna</a>
+            <a href="tillganglighet.html">Tillgänglighet</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Kontakt</h1>
+        
+        <form id="kontaktFormular">
+           <label for="email">E-postadress</label>
+           <input type="email" id="email" name="email" required>
+            
+            <label for="meddelande">Meddelande</label>
+            <textarea id="meddelande" name="meddelande" rows="5" required></textarea>
+            
+            <button class="cta-knapp" onclick="visaBekraftelse(event)">Skicka</button>
+            
+            <div id="bekraftelse" style="display: none; background-color: #d4edda; color: #155724; padding: 15px; margin-top: 15px; border-radius: 5px; border: 1px solid #c3e6cb;" aria-live="polite">
+                Tack! Ditt meddelande har skickats.
+            </div>
+        </form>
+    </main>
+
+<script>
+    function visaBekraftelse(event) {
+        event.preventDefault(); 
+        
+        var ruta = document.getElementById("bekraftelse");
+        ruta.style.display = "block";
+        
+        document.getElementById("kontaktFormular").reset();
+        
+        setTimeout(function() {
+            ruta.style.display = "none";
+        }, 4000);
+    }
+</script>
+</body>
+</html>
